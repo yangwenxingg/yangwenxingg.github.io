@@ -1,42 +1,1295 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
-    <title id="title">个人博客</title>
-    <link rel='stylesheet' href='css/GitHub2.css' type='text/css'/>
-    <link rel='stylesheet' href='css/style.css' type='text/css'/>
-    <script src="js/jquery-2.0.3.min.js"></script>
-    <script src="js/director.min.js"></script>   
-    <script src="js/ractive.js"></script>    
-    <script src="js/markdown.js"></script>    
-    <script src="config.js"></script>
-    <script src="http://static.duoshuo.com/embed.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>个人博客</title>
+    <link rel="stylesheet" href="css/GitHub2.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="app.js" defer></script>
 </head>
 <body>
-<div id="header"><h1><a href="#/" class="blog_title">个人博客</a></h1>
+<div id="header"><h1><a href="#/" class="blog_title">个人博客</a></h1></div>
+<main id="container">
+<ul class="postlist" id="articles">
+<li class="postlist"><a href="#post/11">All in Ai</a><span class="datetime">2025-03-23</span></li>
+<li class="postlist"><a href="#post/10">有感而发</a><span class="datetime">2023-08-12</span></li>
+<li class="postlist"><a href="#post/9">《卜算子·自嘲》-丁元英</a><span class="datetime">2023-08-10</span></li>
+<li class="postlist"><a href="#post/8">测开装机必备for mac</a><span class="datetime">2020-07-20</span></li>
+<li class="postlist"><a href="#post/7">免密登陆服务器之expect</a><span class="datetime">2020-07-20</span></li>
+<li class="postlist"><a href="#post/6">三步走做好静态代码扫描</a><span class="datetime">2020-03-04</span></li>
+<li class="postlist"><a href="#post/5">ToDo List</a><span class="datetime">2019-09-08</span></li>
+<li class="postlist"><a href="#post/1">引子</a><span class="datetime">2019-08-25</span></li>
+</ul>
+<div id="article"></div>
+</main>
+<template id="post-11"><article><h1>All in Ai</h1>
+<p class="create_at">yangwenxin1-tal · 2025-03-23</p>
+<div class="content"><h3 dir="auto">AI时代的工程师是什么样的，每个角色如何演进</h3></div>
+<p><a href="https://github.com/yangwenxingg/yangwenxingg.github.io/issues/8">在 GitHub 查看讨论</a></p></article></template>
+<template id="post-10"><article><h1>有感而发</h1>
+<p class="create_at">wenxinYang · 2023-08-12</p>
+<div class="content"><blockquote>
+<p dir="auto">进则凡尘，退则净土</p>
+</blockquote>
+<blockquote>
+<p dir="auto">婷婷玉立，中通外直，不蔓不枝，香远益清，可远观而不可亵玩焉。</p>
+</blockquote></div>
+<p><a href="https://github.com/yangwenxingg/yangwenxingg.github.io/issues/7">在 GitHub 查看讨论</a></p></article></template>
+<template id="post-9"><article><h1>《卜算子·自嘲》-丁元英</h1>
+<p class="create_at">wenxinYang · 2023-08-10</p>
+<div class="content"><p dir="auto"><a target="_blank" rel="noopener noreferrer" href="https://private-user-images.githubusercontent.com/28837901/259672673-50ed4c69-7021-4bb6-984c-45e9366781d8.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTczMjUxOTQsIm5iZiI6MTc5NzMyNDg5NCwicGF0aCI6Ii8yODgzNzkwMS8yNTk2NzI2NzMtNTBlZDRjNjktNzAyMS00YmI2LTk4NGMtNDVlOTM2Njc4MWQ4LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjEyMTUlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMjE1VDA4NTQ1NFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTQxMmZiMTNmZjk5N2Q2ZTVlNzU2OTYwMGQ3NzAyZTBlNGNjMDhhYTdlNGRhNjFhNWNlNjdjODQ5NzMxOTkyMjImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.k8AtKh_lbMLhVZwbyogyrSWZSPJd642bvV0Y3an1gkc"><img src="https://private-user-images.githubusercontent.com/28837901/259672673-50ed4c69-7021-4bb6-984c-45e9366781d8.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTczMjUxOTQsIm5iZiI6MTc5NzMyNDg5NCwicGF0aCI6Ii8yODgzNzkwMS8yNTk2NzI2NzMtNTBlZDRjNjktNzAyMS00YmI2LTk4NGMtNDVlOTM2Njc4MWQ4LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjEyMTUlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMjE1VDA4NTQ1NFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTQxMmZiMTNmZjk5N2Q2ZTVlNzU2OTYwMGQ3NzAyZTBlNGNjMDhhYTdlNGRhNjFhNWNlNjdjODQ5NzMxOTkyMjImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.k8AtKh_lbMLhVZwbyogyrSWZSPJd642bvV0Y3an1gkc" alt="image" style="max-width: 100%;"></a></p>
+<p dir="auto">本是后山人，偶做前堂客。</p>
+<p dir="auto">醉舞经阁半卷书，坐井说天阔，</p>
+<p dir="auto">大志戏功名，海斗量福祸。</p>
+<p dir="auto">论到囊中羞涩时，怒指乾坤错。</p>
+<p dir="auto">欲游山河十万里，伴吾共蹉跎。</p>
+<p dir="auto">酒杯空，灯花落，夜无眠，独高歌，</p>
+<p dir="auto">阅遍天下人无数，知音有几个？</p></div>
+<p><a href="https://github.com/yangwenxingg/yangwenxingg.github.io/issues/6">在 GitHub 查看讨论</a></p></article></template>
+<template id="post-8"><article><h1>测开装机必备for mac</h1>
+<p class="create_at">wenxinYang · 2020-07-20</p>
+<div class="content"><p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/d6db8c05889dd2c2c2de9e781f725fd421651bddd532efdadae8e371c600b5a0/68747470733a2f2f73312e617831782e636f6d2f323032302f30372f32302f5568744b32562e706e67"><img src="https://camo.githubusercontent.com/d6db8c05889dd2c2c2de9e781f725fd421651bddd532efdadae8e371c600b5a0/68747470733a2f2f73312e617831782e636f6d2f323032302f30372f32302f5568744b32562e706e67" alt="UhtK2V.png" data-canonical-src="https://s1.ax1x.com/2020/07/20/UhtK2V.png" style="max-width: 100%;"></a></p>
+<p dir="auto"><a href="https://github.com/wenxinYang/wenxinYang.github.io/files/4945775/for.mac.pdf">测开装机必备for mac.pdf</a></p></div>
+<p><a href="https://github.com/yangwenxingg/yangwenxingg.github.io/issues/5">在 GitHub 查看讨论</a></p></article></template>
+<template id="post-7"><article><h1>免密登陆服务器之expect</h1>
+<p class="create_at">wenxinYang · 2020-07-20</p>
+<div class="content"><blockquote>
+<p dir="auto"><a href="https://blog.csdn.net/weixin_30301183/article/details/95447663" rel="nofollow">expect免密登陆</a></p>
+</blockquote>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="#!/usr/bin/expect
+set node [lindex $argv 0]
+set pass ****
+set user yangwenxin1
+set domain ***
+set cmd p
+if { &quot;$node&quot; == &quot;gray&quot; } {
+puts &quot;\n================ gray机器 =================&quot;
+set environment &quot;3&quot;
+} elseif { &quot;$node&quot; == &quot;online&quot; } {
+puts &quot;\n================ online机器 =================&quot;
+set environment &quot;1&quot;
+} elseif { &quot;$node&quot; == &quot;offline&quot; } {
+puts &quot;\n================ offline机器 =================&quot;
+set environment &quot;2&quot;
+} elseif { &quot;$node&quot; == &quot;help&quot; } {
+puts &quot;\n================ 可选机器 =================&quot;
+puts &quot;{gray|offline|online}\n&quot;
+exit 70
+} else {
+puts &quot;\n================ 未选机器 ================&quot;
+set environment &quot;0&quot;
+}
+spawn ssh -p 10010 -o StrictHostKeyChecking=no &quot;${user}@${domain}&quot;
+expect {
+-re &quot;.MFA auth.&quot; { gets stdin talkey; send &quot;$talkey\r&quot;;exp_continue}
+-re &quot;Opt&gt;&quot; { send &quot;$cmd\r&quot; ;exp_continue}
+-re &quot;Password&gt;:&quot; { send &quot;$pass\r&quot; ; exp_continue }
+-re &quot;password:&quot; { send &quot;$pass\r&quot; ; exp_continue }
+-re &quot;.Host.&quot; { send &quot;$environment\r&quot; }
+}
+interact"><pre class="notranslate"><span class="pl-c"><span class="pl-c">#!</span>/usr/bin/expect</span>
+<span class="pl-c1">set</span> node [lindex <span class="pl-smi">$argv</span> 0]
+<span class="pl-c1">set</span> pass <span class="pl-k">****</span>
+<span class="pl-c1">set</span> user yangwenxin1
+<span class="pl-c1">set</span> domain <span class="pl-k">***</span>
+<span class="pl-c1">set</span> cmd p
+<span class="pl-k">if</span> { <span class="pl-s"><span class="pl-pds">"</span><span class="pl-smi">$node</span><span class="pl-pds">"</span></span> == <span class="pl-s"><span class="pl-pds">"</span>gray<span class="pl-pds">"</span></span> } {
+puts <span class="pl-s"><span class="pl-pds">"</span>\n================ gray机器 =================<span class="pl-pds">"</span></span>
+<span class="pl-c1">set</span> environment <span class="pl-s"><span class="pl-pds">"</span>3<span class="pl-pds">"</span></span>
+} elseif { <span class="pl-s"><span class="pl-pds">"</span><span class="pl-smi">$node</span><span class="pl-pds">"</span></span> == <span class="pl-s"><span class="pl-pds">"</span>online<span class="pl-pds">"</span></span> } {
+puts <span class="pl-s"><span class="pl-pds">"</span>\n================ online机器 =================<span class="pl-pds">"</span></span>
+<span class="pl-c1">set</span> environment <span class="pl-s"><span class="pl-pds">"</span>1<span class="pl-pds">"</span></span>
+} elseif { <span class="pl-s"><span class="pl-pds">"</span><span class="pl-smi">$node</span><span class="pl-pds">"</span></span> == <span class="pl-s"><span class="pl-pds">"</span>offline<span class="pl-pds">"</span></span> } {
+puts <span class="pl-s"><span class="pl-pds">"</span>\n================ offline机器 =================<span class="pl-pds">"</span></span>
+<span class="pl-c1">set</span> environment <span class="pl-s"><span class="pl-pds">"</span>2<span class="pl-pds">"</span></span>
+} elseif { <span class="pl-s"><span class="pl-pds">"</span><span class="pl-smi">$node</span><span class="pl-pds">"</span></span> == <span class="pl-s"><span class="pl-pds">"</span>help<span class="pl-pds">"</span></span> } {
+puts <span class="pl-s"><span class="pl-pds">"</span>\n================ 可选机器 =================<span class="pl-pds">"</span></span>
+puts <span class="pl-s"><span class="pl-pds">"</span>{gray|offline|online}\n<span class="pl-pds">"</span></span>
+<span class="pl-c1">exit</span> 70
+} <span class="pl-k">else</span> {
+puts <span class="pl-s"><span class="pl-pds">"</span>\n================ 未选机器 ================<span class="pl-pds">"</span></span>
+<span class="pl-c1">set</span> environment <span class="pl-s"><span class="pl-pds">"</span>0<span class="pl-pds">"</span></span>
+}
+spawn ssh -p 10010 -o StrictHostKeyChecking=no <span class="pl-s"><span class="pl-pds">"</span><span class="pl-smi">${user}</span>@<span class="pl-smi">${domain}</span><span class="pl-pds">"</span></span>
+expect {
+-re <span class="pl-s"><span class="pl-pds">"</span>.MFA auth.<span class="pl-pds">"</span></span> { gets stdin talkey<span class="pl-k">;</span> send <span class="pl-s"><span class="pl-pds">"</span><span class="pl-smi">$talkey</span>\r<span class="pl-pds">"</span></span><span class="pl-k">;</span>exp_continue}
+-re <span class="pl-s"><span class="pl-pds">"</span>Opt&gt;<span class="pl-pds">"</span></span> { send <span class="pl-s"><span class="pl-pds">"</span><span class="pl-smi">$cmd</span>\r<span class="pl-pds">"</span></span> <span class="pl-k">;</span>exp_continue}
+-re <span class="pl-s"><span class="pl-pds">"</span>Password&gt;:<span class="pl-pds">"</span></span> { send <span class="pl-s"><span class="pl-pds">"</span><span class="pl-smi">$pass</span>\r<span class="pl-pds">"</span></span> <span class="pl-k">;</span> exp_continue }
+-re <span class="pl-s"><span class="pl-pds">"</span>password:<span class="pl-pds">"</span></span> { send <span class="pl-s"><span class="pl-pds">"</span><span class="pl-smi">$pass</span>\r<span class="pl-pds">"</span></span> <span class="pl-k">;</span> exp_continue }
+-re <span class="pl-s"><span class="pl-pds">"</span>.Host.<span class="pl-pds">"</span></span> { send <span class="pl-s"><span class="pl-pds">"</span><span class="pl-smi">$environment</span>\r<span class="pl-pds">"</span></span> }
+}
+interact</pre></div>
+<div class="highlight highlight-text-html-php notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="&lt;?php
+     echo 123;
+     echo 12322;"><pre class="notranslate"><span class="pl-ent">&lt;?php</span>
+     <span class="pl-k">echo</span> <span class="pl-c1">123</span>;
+     <span class="pl-k">echo</span> <span class="pl-c1">12322</span>;</pre></div>
+<p dir="auto"><a href="https://github.com/wenxinYang/wenxinYang.github.io/issues/7" data-hovercard-type="issue" data-hovercard-url="/wenxinYang/wenxinYang.github.io/issues/7/hovercard">github</a></p></div>
+<h2>评论</h2>
+<section><p>wenxinYang · 2021-06-29</p><div class="content"><p dir="auto">`#!/usr/bin/expect<br>
+set node [lindex $argv 0]<br>
+set pass ****<br>
+set user yangwenxin1<br>
+set domain ***<br>
+set cmd p</p>
+<p dir="auto">if { "$node" == "gray" } {<br>
+puts "\n================ gray机器 ================="<br>
+set environment "3"<br>
+} elseif { "$node" == "online" } {<br>
+puts "\n================ online机器 ================="<br>
+set environment "1"<br>
+} elseif { "$node" == "offline" } {<br>
+puts "\n================ offline机器 ================="<br>
+set environment "2"<br>
+} elseif { "$node" == "help" } {<br>
+puts "\n================ 可选机器 ================="<br>
+puts "{gray|offline|online}\n"<br>
+exit 70<br>
+} else {<br>
+puts "\n================ 未选机器 ================"<br>
+set environment "0"<br>
+}</p>
+<p dir="auto">spawn ssh -p 10010 -o StrictHostKeyChecking=no "${user}@${domain}"<br>
+expect {<br>
+-re ".<em>MFA auth</em>." { gets stdin talkey; send "$talkey\r";exp_continue}<br>
+-re "Opt&gt;" { send "$cmd\r" ;exp_continue}<br>
+-re "Password&gt;:" { send "$pass\r" ; exp_continue }<br>
+-re "password:" { send "$pass\r" ; exp_continue }<br>
+-re ".<em>Host</em>." { send "$environment\r" }<br>
+}<br>
+interact`</p></div></section>
+<p><a href="https://github.com/yangwenxingg/yangwenxingg.github.io/issues/4">在 GitHub 查看讨论</a></p></article></template>
+<template id="post-6"><article><h1>三步走做好静态代码扫描</h1>
+<p class="create_at">wenxinYang · 2020-03-04</p>
+<div class="content"><p dir="auto"><strong>三步走做好静态代码扫描</strong><br>
+<em>一般来说，使用静态代码扫描提升代码质量需要分三步走：止血，修复，规范化。</em></p>
+<p dir="auto">#<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="484909187" data-permission-text="Title is private" data-url="https://github.com/wenxinYang/wenxinYang.github.io/issues/1" data-hovercard-type="issue" data-hovercard-url="/wenxinYang/wenxinYang.github.io/issues/1/hovercard" href="https://github.com/wenxinYang/wenxinYang.github.io/issues/1">#1</a>. 止血</p>
+<p dir="auto">这和到医院看外伤的道理一样，第一步肯定是先止血。任何不经止血谈疗效的行为都是耍流氓。静态代码扫描技术很多时候之所以好看不好用，就是因为停留在了疗效评估层面，而不是先进行质量止血。回想一下应用静态代码扫描技术时的常见场景:</p>
+<ol dir="auto">
+<li>
+<p dir="auto">满怀信心的引入静态扫描技术</p>
+</li>
+<li>
+<p dir="auto">扫了一下发现有成干上万个代码问题</p>
+</li>
+<li>
+<p dir="auto">成千上万个代码问题不知从何处下手开始修复</p>
+</li>
+<li>
+<p dir="auto">放弃对代码进行静态扫描，进而认为静态代码扫描技术没有用</p>
+</li>
+</ol>
+<p dir="auto">这就是个典型的只谈疗效不止血的例子，会非常打击病人家属(程序员)的信心。</p>
+<p dir="auto">##2. 修复</p>
+<p dir="auto">依然用看病来类比，止血后第二步就是为伤口缝针进行修复。假设有两个伤口，一个伤口病情经常反复，一个伤口病情非常稳定，我们先为哪个伤口缝针呢？显然是应该先料理病情经常反复的伤口。这就是静态代码扫中的另一个坑，很多同学在修复扫描出的代码问题时，是遍历问题列表逐一修复，并不会关注这是稳定代码还是新增或修改频繁的代码。一般来说，稳定代码中的代码问题造成重大Bug的概率很低，因为已经稳定运行很久了。但是，新增或修改频繁的代码中的代码问题，往往会引起重大Bug甚至线上故障。</p>
+<p dir="auto">让我们再回想一个应用静态代码扫描技术时的常见场景</p>
+<ol dir="auto">
+<li>
+<p dir="auto">引入代码扫描后，扫出了很多问题，看了几个也确实是问题</p>
+</li>
+<li>
+<p dir="auto">终于不忙了，开始集中精力修复问题</p>
+</li>
+<li>
+<p dir="auto">开始遍历问题列表，一个接一个的修复</p>
+</li>
+<li>
+<p dir="auto">突然接到报告，说线上有故障，定位以后发现是个代码问题。其实扫描工具已经发现了这个问题，只不过由于在问题列表中顺序靠后，所以还没来得及修复</p>
+</li>
+<li>
+<p dir="auto">放弃对代码问题进行修复，进而认为静态代码扫描技术没有用</p>
+</li>
+</ol>
+<p dir="auto">所以修复问题时，一定要分清轻重缓急，逐一遍历的方式成本收益太低，也会很打击程序员的信心</p>
+<p dir="auto">##3. 常态化</p>
+<p dir="auto">还是用看病来说，止血缝针出院以后怎么办呢？医生一定会嘱咐定期回医院复查。静态代码扫描也一样，如果不能够将代码扫描集成在研发流程中，持续关注，依然无法最大化代码扫描的价值。</p>
+<p dir="auto">再来一个应用静态代码扫描技木时的常见场景吧</p>
+<ol dir="auto">
+<li>
+<p dir="auto">引入代码扫描后，扫出了很多问题，也修复了很多问题，感觉代码质量提升很大</p>
+</li>
+<li>
+<p dir="auto">由于没有自动化的定期扫描，慢慢也就忘记了扫描这回事</p>
+</li>
+<li>
+<p dir="auto">几个月后突然想起了代码扫描这事，结果一扫吓了一跳，又出现了很多代码问题</p>
+</li>
+<li>
+<p dir="auto">感觉再修一遍的成本很大，放弃修复，进而认为静态代码扫描技术没有用</p>
+</li>
+</ol>
+<p dir="auto">所以代码扫描必须集成在研发流程中，每次新代码的产生，都用通过代码扫描的检验。代码扫描应成为程序员的一个隐形助手，持续监控代码质量，当代码出现腐化时及时出现，而不是隔三差五绐程序员一个“惊喜”。</p></div>
+<p><a href="https://github.com/yangwenxingg/yangwenxingg.github.io/issues/3">在 GitHub 查看讨论</a></p></article></template>
+<template id="post-5"><article><h1>ToDo List</h1>
+<p class="create_at">wenxinYang · 2019-09-08</p>
+<div class="content">
+
+
+  
+  
+  &lt;title&gt;&lt;/title&gt;
+  &lt;style&gt;
+  <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/font-face/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/font-face">@font-face</a> {
+  font-family: octicons-link;
+  src: url(data:font/woff;charset=utf-8;base64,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) format('woff');
+}
+<p dir="auto">.markdown-body .octicon {<br>
+display: inline-block;<br>
+fill: currentColor;<br>
+vertical-align: text-bottom;<br>
+}</p>
+<p dir="auto">.markdown-body .anchor {<br>
+float: left;<br>
+line-height: 1;<br>
+margin-left: -20px;<br>
+padding-right: 4px;<br>
+}</p>
+<p dir="auto">.markdown-body .anchor:focus {<br>
+outline: none;<br>
+}</p>
+<p dir="auto">.markdown-body h1 .octicon-link,<br>
+.markdown-body h2 .octicon-link,<br>
+.markdown-body h3 .octicon-link,<br>
+.markdown-body h4 .octicon-link,<br>
+.markdown-body h5 .octicon-link,<br>
+.markdown-body h6 .octicon-link {<br>
+color: #1b1f23;<br>
+vertical-align: middle;<br>
+visibility: hidden;<br>
+}</p>
+<p dir="auto">.markdown-body h1:hover .anchor,<br>
+.markdown-body h2:hover .anchor,<br>
+.markdown-body h3:hover .anchor,<br>
+.markdown-body h4:hover .anchor,<br>
+.markdown-body h5:hover .anchor,<br>
+.markdown-body h6:hover .anchor {<br>
+text-decoration: none;<br>
+}</p>
+<p dir="auto">.markdown-body h1:hover .anchor .octicon-link,<br>
+.markdown-body h2:hover .anchor .octicon-link,<br>
+.markdown-body h3:hover .anchor .octicon-link,<br>
+.markdown-body h4:hover .anchor .octicon-link,<br>
+.markdown-body h5:hover .anchor .octicon-link,<br>
+.markdown-body h6:hover .anchor .octicon-link {<br>
+visibility: visible;<br>
+}</p>
+<p dir="auto">.markdown-body {<br>
+-ms-text-size-adjust: 100%;<br>
+-webkit-text-size-adjust: 100%;<br>
+color: #24292e;<br>
+line-height: 1.5;<br>
+font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol;<br>
+font-size: 16px;<br>
+line-height: 1.5;<br>
+word-wrap: break-word;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-c {<br>
+color: #6a737d;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-c1,<br>
+.markdown-body .pl-s .pl-v {<br>
+color: #005cc5;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-e,<br>
+.markdown-body .pl-en {<br>
+color: #6f42c1;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-s .pl-s1,<br>
+.markdown-body .pl-smi {<br>
+color: #24292e;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-ent {<br>
+color: #22863a;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-k {<br>
+color: #d73a49;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-pds,<br>
+.markdown-body .pl-s,<br>
+.markdown-body .pl-s .pl-pse .pl-s1,<br>
+.markdown-body .pl-sr,<br>
+.markdown-body .pl-sr .pl-cce,<br>
+.markdown-body .pl-sr .pl-sra,<br>
+.markdown-body .pl-sr .pl-sre {<br>
+color: #032f62;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-smw,<br>
+.markdown-body .pl-v {<br>
+color: #e36209;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-bu {<br>
+color: #b31d28;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-ii {<br>
+background-color: #b31d28;<br>
+color: #fafbfc;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-c2 {<br>
+background-color: #d73a49;<br>
+color: #fafbfc;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-c2:before {<br>
+content: "^M";<br>
+}</p>
+<p dir="auto">.markdown-body .pl-sr .pl-cce {<br>
+color: #22863a;<br>
+font-weight: 700;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-ml {<br>
+color: #735c0f;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-mh,<br>
+.markdown-body .pl-mh .pl-en,<br>
+.markdown-body .pl-ms {<br>
+color: #005cc5;<br>
+font-weight: 700;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-mi {<br>
+color: #24292e;<br>
+font-style: italic;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-mb {<br>
+color: #24292e;<br>
+font-weight: 700;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-md {<br>
+background-color: #ffeef0;<br>
+color: #b31d28;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-mi1 {<br>
+background-color: #f0fff4;<br>
+color: #22863a;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-mc {<br>
+background-color: #ffebda;<br>
+color: #e36209;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-mi2 {<br>
+background-color: #005cc5;<br>
+color: #f6f8fa;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-mdr {<br>
+color: #6f42c1;<br>
+font-weight: 700;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-ba {<br>
+color: #586069;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-sg {<br>
+color: #959da5;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-corl {<br>
+color: #032f62;<br>
+text-decoration: underline;<br>
+}</p>
+<p dir="auto">.markdown-body details {<br>
+display: block;<br>
+}</p>
+<p dir="auto">.markdown-body summary {<br>
+display: list-item;<br>
+}</p>
+<p dir="auto">.markdown-body a {<br>
+background-color: transparent;<br>
+}</p>
+<p dir="auto">.markdown-body a:active,<br>
+.markdown-body a:hover {<br>
+outline-width: 0;<br>
+}</p>
+<p dir="auto">.markdown-body strong {<br>
+font-weight: inherit;<br>
+font-weight: bolder;<br>
+}</p>
+<p dir="auto">.markdown-body h1 {<br>
+font-size: 2em;<br>
+margin: .67em 0;<br>
+}</p>
+<p dir="auto">.markdown-body img {<br>
+border-style: none;<br>
+}</p>
+<p dir="auto">.markdown-body code,<br>
+.markdown-body kbd,<br>
+.markdown-body pre {<br>
+font-family: monospace,monospace;<br>
+font-size: 1em;<br>
+}</p>
+<p dir="auto">.markdown-body hr {<br>
+box-sizing: content-box;<br>
+height: 0;<br>
+overflow: visible;<br>
+}</p>
+<p dir="auto">.markdown-body input {<br>
+font: inherit;<br>
+margin: 0;<br>
+}</p>
+<p dir="auto">.markdown-body input {<br>
+overflow: visible;<br>
+}</p>
+<p dir="auto">.markdown-body [type=checkbox] {<br>
+box-sizing: border-box;<br>
+padding: 0;<br>
+}</p>
+<p dir="auto">.markdown-body * {<br>
+box-sizing: border-box;<br>
+}</p>
+<p dir="auto">.markdown-body input {<br>
+font-family: inherit;<br>
+font-size: inherit;<br>
+line-height: inherit;<br>
+}</p>
+<p dir="auto">.markdown-body a {<br>
+color: #0366d6;<br>
+text-decoration: none;<br>
+}</p>
+<p dir="auto">.markdown-body a:hover {<br>
+text-decoration: underline;<br>
+}</p>
+<p dir="auto">.markdown-body strong {<br>
+font-weight: 600;<br>
+}</p>
+<p dir="auto">.markdown-body hr {<br>
+background: transparent;<br>
+border: 0;<br>
+border-bottom: 1px solid #dfe2e5;<br>
+height: 0;<br>
+margin: 15px 0;<br>
+overflow: hidden;<br>
+}</p>
+<p dir="auto">.markdown-body hr:before {<br>
+content: "";<br>
+display: table;<br>
+}</p>
+<p dir="auto">.markdown-body hr:after {<br>
+clear: both;<br>
+content: "";<br>
+display: table;<br>
+}</p>
+<p dir="auto">.markdown-body table {<br>
+border-collapse: collapse;<br>
+border-spacing: 0;<br>
+}</p>
+<p dir="auto">.markdown-body td,<br>
+.markdown-body th {<br>
+padding: 0;<br>
+}</p>
+<p dir="auto">.markdown-body details summary {<br>
+cursor: pointer;<br>
+}</p>
+<p dir="auto">.markdown-body h1,<br>
+.markdown-body h2,<br>
+.markdown-body h3,<br>
+.markdown-body h4,<br>
+.markdown-body h5,<br>
+.markdown-body h6 {<br>
+margin-bottom: 0;<br>
+margin-top: 0;<br>
+}</p>
+<p dir="auto">.markdown-body h1 {<br>
+font-size: 32px;<br>
+}</p>
+<p dir="auto">.markdown-body h1,<br>
+.markdown-body h2 {<br>
+font-weight: 600;<br>
+}</p>
+<p dir="auto">.markdown-body h2 {<br>
+font-size: 24px;<br>
+}</p>
+<p dir="auto">.markdown-body h3 {<br>
+font-size: 20px;<br>
+}</p>
+<p dir="auto">.markdown-body h3,<br>
+.markdown-body h4 {<br>
+font-weight: 600;<br>
+}</p>
+<p dir="auto">.markdown-body h4 {<br>
+font-size: 16px;<br>
+}</p>
+<p dir="auto">.markdown-body h5 {<br>
+font-size: 14px;<br>
+}</p>
+<p dir="auto">.markdown-body h5,<br>
+.markdown-body h6 {<br>
+font-weight: 600;<br>
+}</p>
+<p dir="auto">.markdown-body h6 {<br>
+font-size: 12px;<br>
+}</p>
+<p dir="auto">.markdown-body p {<br>
+margin-bottom: 10px;<br>
+margin-top: 0;<br>
+}</p>
+<p dir="auto">.markdown-body blockquote {<br>
+margin: 0;<br>
+}</p>
+<p dir="auto">.markdown-body ol,<br>
+.markdown-body ul {<br>
+margin-bottom: 0;<br>
+margin-top: 0;<br>
+padding-left: 0;<br>
+}</p>
+<p dir="auto">.markdown-body ol ol,<br>
+.markdown-body ul ol {<br>
+list-style-type: lower-roman;<br>
+}</p>
+<p dir="auto">.markdown-body ol ol ol,<br>
+.markdown-body ol ul ol,<br>
+.markdown-body ul ol ol,<br>
+.markdown-body ul ul ol {<br>
+list-style-type: lower-alpha;<br>
+}</p>
+<p dir="auto">.markdown-body dd {<br>
+margin-left: 0;<br>
+}</p>
+<p dir="auto">.markdown-body code,<br>
+.markdown-body pre {<br>
+font-family: SFMono-Regular,Consolas,Liberation Mono,Menlo,Courier,monospace;<br>
+font-size: 12px;<br>
+}</p>
+<p dir="auto">.markdown-body pre {<br>
+margin-bottom: 0;<br>
+margin-top: 0;<br>
+}</p>
+<p dir="auto">.markdown-body input::-webkit-inner-spin-button,<br>
+.markdown-body input::-webkit-outer-spin-button {<br>
+-webkit-appearance: none;<br>
+appearance: none;<br>
+margin: 0;<br>
+}</p>
+<p dir="auto">.markdown-body .border {<br>
+border: 1px solid #e1e4e8!important;<br>
+}</p>
+<p dir="auto">.markdown-body .border-0 {<br>
+border: 0!important;<br>
+}</p>
+<p dir="auto">.markdown-body .border-bottom {<br>
+border-bottom: 1px solid #e1e4e8!important;<br>
+}</p>
+<p dir="auto">.markdown-body .rounded-1 {<br>
+border-radius: 3px!important;<br>
+}</p>
+<p dir="auto">.markdown-body .bg-white {<br>
+background-color: #fff!important;<br>
+}</p>
+<p dir="auto">.markdown-body .bg-gray-light {<br>
+background-color: #fafbfc!important;<br>
+}</p>
+<p dir="auto">.markdown-body .text-gray-light {<br>
+color: #6a737d!important;<br>
+}</p>
+<p dir="auto">.markdown-body .mb-0 {<br>
+margin-bottom: 0!important;<br>
+}</p>
+<p dir="auto">.markdown-body .my-2 {<br>
+margin-bottom: 8px!important;<br>
+margin-top: 8px!important;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-0 {<br>
+padding-left: 0!important;<br>
+}</p>
+<p dir="auto">.markdown-body .py-0 {<br>
+padding-bottom: 0!important;<br>
+padding-top: 0!important;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-1 {<br>
+padding-left: 4px!important;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-2 {<br>
+padding-left: 8px!important;<br>
+}</p>
+<p dir="auto">.markdown-body .py-2 {<br>
+padding-bottom: 8px!important;<br>
+padding-top: 8px!important;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-3,<br>
+.markdown-body .px-3 {<br>
+padding-left: 16px!important;<br>
+}</p>
+<p dir="auto">.markdown-body .px-3 {<br>
+padding-right: 16px!important;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-4 {<br>
+padding-left: 24px!important;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-5 {<br>
+padding-left: 32px!important;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-6 {<br>
+padding-left: 40px!important;<br>
+}</p>
+<p dir="auto">.markdown-body .f6 {<br>
+font-size: 12px!important;<br>
+}</p>
+<p dir="auto">.markdown-body .lh-condensed {<br>
+line-height: 1.25!important;<br>
+}</p>
+<p dir="auto">.markdown-body .text-bold {<br>
+font-weight: 600!important;<br>
+}</p>
+<p dir="auto">.markdown-body:before {<br>
+content: "";<br>
+display: table;<br>
+}</p>
+<p dir="auto">.markdown-body:after {<br>
+clear: both;<br>
+content: "";<br>
+display: table;<br>
+}</p>
+<p dir="auto">.markdown-body&gt;:first-child {<br>
+margin-top: 0!important;<br>
+}</p>
+<p dir="auto">.markdown-body&gt;:last-child {<br>
+margin-bottom: 0!important;<br>
+}</p>
+<p dir="auto">.markdown-body a:not([href]) {<br>
+color: inherit;<br>
+text-decoration: none;<br>
+}</p>
+<p dir="auto">.markdown-body blockquote,<br>
+.markdown-body dl,<br>
+.markdown-body ol,<br>
+.markdown-body p,<br>
+.markdown-body pre,<br>
+.markdown-body table,<br>
+.markdown-body ul {<br>
+margin-bottom: 16px;<br>
+margin-top: 0;<br>
+}</p>
+<p dir="auto">.markdown-body hr {<br>
+background-color: #e1e4e8;<br>
+border: 0;<br>
+height: .25em;<br>
+margin: 24px 0;<br>
+padding: 0;<br>
+}</p>
+<p dir="auto">.markdown-body blockquote {<br>
+border-left: .25em solid #dfe2e5;<br>
+color: #6a737d;<br>
+padding: 0 1em;<br>
+}</p>
+<p dir="auto">.markdown-body blockquote&gt;:first-child {<br>
+margin-top: 0;<br>
+}</p>
+<p dir="auto">.markdown-body blockquote&gt;:last-child {<br>
+margin-bottom: 0;<br>
+}</p>
+<p dir="auto">.markdown-body kbd {<br>
+background-color: #fafbfc;<br>
+border: 1px solid #c6cbd1;<br>
+border-bottom-color: #959da5;<br>
+border-radius: 3px;<br>
+box-shadow: inset 0 -1px 0 #959da5;<br>
+color: #444d56;<br>
+display: inline-block;<br>
+font-size: 11px;<br>
+line-height: 10px;<br>
+padding: 3px 5px;<br>
+vertical-align: middle;<br>
+}</p>
+<p dir="auto">.markdown-body h1,<br>
+.markdown-body h2,<br>
+.markdown-body h3,<br>
+.markdown-body h4,<br>
+.markdown-body h5,<br>
+.markdown-body h6 {<br>
+font-weight: 600;<br>
+line-height: 1.25;<br>
+margin-bottom: 16px;<br>
+margin-top: 24px;<br>
+}</p>
+<p dir="auto">.markdown-body h1 {<br>
+font-size: 2em;<br>
+}</p>
+<p dir="auto">.markdown-body h1,<br>
+.markdown-body h2 {<br>
+border-bottom: 1px solid #eaecef;<br>
+padding-bottom: .3em;<br>
+}</p>
+<p dir="auto">.markdown-body h2 {<br>
+font-size: 1.5em;<br>
+}</p>
+<p dir="auto">.markdown-body h3 {<br>
+font-size: 1.25em;<br>
+}</p>
+<p dir="auto">.markdown-body h4 {<br>
+font-size: 1em;<br>
+}</p>
+<p dir="auto">.markdown-body h5 {<br>
+font-size: .875em;<br>
+}</p>
+<p dir="auto">.markdown-body h6 {<br>
+color: #6a737d;<br>
+font-size: .85em;<br>
+}</p>
+<p dir="auto">.markdown-body ol,<br>
+.markdown-body ul {<br>
+padding-left: 2em;<br>
+}</p>
+<p dir="auto">.markdown-body ol ol,<br>
+.markdown-body ol ul,<br>
+.markdown-body ul ol,<br>
+.markdown-body ul ul {<br>
+margin-bottom: 0;<br>
+margin-top: 0;<br>
+}</p>
+<p dir="auto">.markdown-body li {<br>
+word-wrap: break-all;<br>
+}</p>
+<p dir="auto">.markdown-body li&gt;p {<br>
+margin-top: 16px;<br>
+}</p>
+<p dir="auto">.markdown-body li+li {<br>
+margin-top: .25em;<br>
+}</p>
+<p dir="auto">.markdown-body dl {<br>
+padding: 0;<br>
+}</p>
+<p dir="auto">.markdown-body dl dt {<br>
+font-size: 1em;<br>
+font-style: italic;<br>
+font-weight: 600;<br>
+margin-top: 16px;<br>
+padding: 0;<br>
+}</p>
+<p dir="auto">.markdown-body dl dd {<br>
+margin-bottom: 16px;<br>
+padding: 0 16px;<br>
+}</p>
+<p dir="auto">.markdown-body table {<br>
+display: block;<br>
+overflow: auto;<br>
+width: 100%;<br>
+}</p>
+<p dir="auto">.markdown-body table th {<br>
+font-weight: 600;<br>
+}</p>
+<p dir="auto">.markdown-body table td,<br>
+.markdown-body table th {<br>
+border: 1px solid #dfe2e5;<br>
+padding: 6px 13px;<br>
+}</p>
+<p dir="auto">.markdown-body table tr {<br>
+background-color: #fff;<br>
+border-top: 1px solid #c6cbd1;<br>
+}</p>
+<p dir="auto">.markdown-body table tr:nth-child(2n) {<br>
+background-color: #f6f8fa;<br>
+}</p>
+<p dir="auto">.markdown-body img {<br>
+background-color: #fff;<br>
+box-sizing: content-box;<br>
+max-width: 100%;<br>
+}</p>
+<p dir="auto">.markdown-body img[align=right] {<br>
+padding-left: 20px;<br>
+}</p>
+<p dir="auto">.markdown-body img[align=left] {<br>
+padding-right: 20px;<br>
+}</p>
+<p dir="auto">.markdown-body code {<br>
+background-color: rgba(27,31,35,.05);<br>
+border-radius: 3px;<br>
+font-size: 85%;<br>
+margin: 0;<br>
+padding: .2em .4em;<br>
+}</p>
+<p dir="auto">.markdown-body pre {<br>
+word-wrap: normal;<br>
+}</p>
+<p dir="auto">.markdown-body pre&gt;code {<br>
+background: transparent;<br>
+border: 0;<br>
+font-size: 100%;<br>
+margin: 0;<br>
+padding: 0;<br>
+white-space: pre;<br>
+word-break: normal;<br>
+}</p>
+<p dir="auto">.markdown-body .highlight {<br>
+margin-bottom: 16px;<br>
+}</p>
+<p dir="auto">.markdown-body .highlight pre {<br>
+margin-bottom: 0;<br>
+word-break: normal;<br>
+}</p>
+<p dir="auto">.markdown-body .highlight pre,<br>
+.markdown-body pre {<br>
+background-color: #f6f8fa;<br>
+border-radius: 3px;<br>
+font-size: 85%;<br>
+line-height: 1.45;<br>
+overflow: auto;<br>
+padding: 16px;<br>
+}</p>
+<p dir="auto">.markdown-body pre code {<br>
+background-color: transparent;<br>
+border: 0;<br>
+display: inline;<br>
+line-height: inherit;<br>
+margin: 0;<br>
+max-width: auto;<br>
+overflow: visible;<br>
+padding: 0;<br>
+word-wrap: normal;<br>
+}</p>
+<p dir="auto">.markdown-body .commit-tease-sha {<br>
+color: #444d56;<br>
+display: inline-block;<br>
+font-family: SFMono-Regular,Consolas,Liberation Mono,Menlo,Courier,monospace;<br>
+font-size: 90%;<br>
+}</p>
+<p dir="auto">.markdown-body .blob-wrapper {<br>
+border-bottom-left-radius: 3px;<br>
+border-bottom-right-radius: 3px;<br>
+overflow-x: auto;<br>
+overflow-y: hidden;<br>
+}</p>
+<p dir="auto">.markdown-body .blob-wrapper-embedded {<br>
+max-height: 240px;<br>
+overflow-y: auto;<br>
+}</p>
+<p dir="auto">.markdown-body .blob-num {<br>
+-moz-user-select: none;<br>
+-ms-user-select: none;<br>
+-webkit-user-select: none;<br>
+color: rgba(27,31,35,.3);<br>
+cursor: pointer;<br>
+font-family: SFMono-Regular,Consolas,Liberation Mono,Menlo,Courier,monospace;<br>
+font-size: 12px;<br>
+line-height: 20px;<br>
+min-width: 50px;<br>
+padding-left: 10px;<br>
+padding-right: 10px;<br>
+text-align: right;<br>
+user-select: none;<br>
+vertical-align: top;<br>
+white-space: nowrap;<br>
+width: 1%;<br>
+}</p>
+<p dir="auto">.markdown-body .blob-num:hover {<br>
+color: rgba(27,31,35,.6);<br>
+}</p>
+<p dir="auto">.markdown-body .blob-num:before {<br>
+content: attr(data-line-number);<br>
+}</p>
+<p dir="auto">.markdown-body .blob-code {<br>
+line-height: 20px;<br>
+padding-left: 10px;<br>
+padding-right: 10px;<br>
+position: relative;<br>
+vertical-align: top;<br>
+}</p>
+<p dir="auto">.markdown-body .blob-code-inner {<br>
+color: #24292e;<br>
+font-family: SFMono-Regular,Consolas,Liberation Mono,Menlo,Courier,monospace;<br>
+font-size: 12px;<br>
+overflow: visible;<br>
+white-space: pre;<br>
+word-wrap: normal;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-token.active,<br>
+.markdown-body .pl-token:hover {<br>
+background: #ffea7f;<br>
+cursor: pointer;<br>
+}</p>
+<p dir="auto">.markdown-body kbd {<br>
+background-color: #fafbfc;<br>
+border: 1px solid #d1d5da;<br>
+border-bottom-color: #c6cbd1;<br>
+border-radius: 3px;<br>
+box-shadow: inset 0 -1px 0 #c6cbd1;<br>
+color: #444d56;<br>
+display: inline-block;<br>
+font: 11px SFMono-Regular,Consolas,Liberation Mono,Menlo,Courier,monospace;<br>
+line-height: 10px;<br>
+padding: 3px 5px;<br>
+vertical-align: middle;<br>
+}</p>
+<p dir="auto">.markdown-body :checked+.radio-label {<br>
+border-color: #0366d6;<br>
+position: relative;<br>
+z-index: 1;<br>
+}</p>
+<p dir="auto">.markdown-body .tab-size[data-tab-size="1"] {<br>
+-moz-tab-size: 1;<br>
+tab-size: 1;<br>
+}</p>
+<p dir="auto">.markdown-body .tab-size[data-tab-size="2"] {<br>
+-moz-tab-size: 2;<br>
+tab-size: 2;<br>
+}</p>
+<p dir="auto">.markdown-body .tab-size[data-tab-size="3"] {<br>
+-moz-tab-size: 3;<br>
+tab-size: 3;<br>
+}</p>
+<p dir="auto">.markdown-body .tab-size[data-tab-size="4"] {<br>
+-moz-tab-size: 4;<br>
+tab-size: 4;<br>
+}</p>
+<p dir="auto">.markdown-body .tab-size[data-tab-size="5"] {<br>
+-moz-tab-size: 5;<br>
+tab-size: 5;<br>
+}</p>
+<p dir="auto">.markdown-body .tab-size[data-tab-size="6"] {<br>
+-moz-tab-size: 6;<br>
+tab-size: 6;<br>
+}</p>
+<p dir="auto">.markdown-body .tab-size[data-tab-size="7"] {<br>
+-moz-tab-size: 7;<br>
+tab-size: 7;<br>
+}</p>
+<p dir="auto">.markdown-body .tab-size[data-tab-size="8"] {<br>
+-moz-tab-size: 8;<br>
+tab-size: 8;<br>
+}</p>
+<p dir="auto">.markdown-body .tab-size[data-tab-size="9"] {<br>
+-moz-tab-size: 9;<br>
+tab-size: 9;<br>
+}</p>
+<p dir="auto">.markdown-body .tab-size[data-tab-size="10"] {<br>
+-moz-tab-size: 10;<br>
+tab-size: 10;<br>
+}</p>
+<p dir="auto">.markdown-body .tab-size[data-tab-size="11"] {<br>
+-moz-tab-size: 11;<br>
+tab-size: 11;<br>
+}</p>
+<p dir="auto">.markdown-body .tab-size[data-tab-size="12"] {<br>
+-moz-tab-size: 12;<br>
+tab-size: 12;<br>
+}</p>
+<p dir="auto">.markdown-body .task-list-item {<br>
+list-style-type: none;<br>
+}</p>
+<p dir="auto">.markdown-body .task-list-item+.task-list-item {<br>
+margin-top: 3px;<br>
+}</p>
+<p dir="auto">.markdown-body .task-list-item input {<br>
+margin: 0 .2em .25em -1.6em;<br>
+vertical-align: middle;<br>
+}</p>
+<p dir="auto">.markdown-body hr {<br>
+border-bottom-color: #eee;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-0 {<br>
+padding-left: 0!important;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-1 {<br>
+padding-left: 4px!important;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-2 {<br>
+padding-left: 8px!important;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-3 {<br>
+padding-left: 16px!important;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-4 {<br>
+padding-left: 24px!important;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-5 {<br>
+padding-left: 32px!important;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-6 {<br>
+padding-left: 40px!important;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-7 {<br>
+padding-left: 48px!important;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-8 {<br>
+padding-left: 64px!important;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-9 {<br>
+padding-left: 80px!important;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-10 {<br>
+padding-left: 96px!important;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-11 {<br>
+padding-left: 112px!important;<br>
+}</p>
+<p dir="auto">.markdown-body .pl-12 {<br>
+padding-left: 128px!important;<br>
+}</p>
+  &lt;/style&gt;
+  &lt;style&gt;
+  /**
+ * prism.js default theme for JavaScript, CSS and HTML
+ * Based on dabblet (http://dabblet.com)
+ * <a class="user-mention notranslate" data-hovercard-type="organization" data-hovercard-url="/orgs/author/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/author">@author</a> Lea Verou
+ */
+<p dir="auto">code[class*="language-"],<br>
+pre[class*="language-"] {<br>
+color: black;<br>
+background: none;<br>
+text-shadow: 0 1px white;<br>
+font-family: Consolas, Monaco, 'Andale Mono', 'Ubuntu Mono', monospace;<br>
+font-size: 1em;<br>
+text-align: left;<br>
+white-space: pre;<br>
+word-spacing: normal;<br>
+word-break: normal;<br>
+word-wrap: normal;<br>
+line-height: 1.5;</p>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="-moz-tab-size: 4;
+-o-tab-size: 4;
+tab-size: 4;
+
+-webkit-hyphens: none;
+-moz-hyphens: none;
+-ms-hyphens: none;
+hyphens: none;"><pre class="notranslate"><code class="notranslate">-moz-tab-size: 4;
+-o-tab-size: 4;
+tab-size: 4;
+
+-webkit-hyphens: none;
+-moz-hyphens: none;
+-ms-hyphens: none;
+hyphens: none;
+</code></pre></div>
+<p dir="auto">}</p>
+<p dir="auto">pre[class*="language-"]::-moz-selection, pre[class*="language-"] ::-moz-selection,<br>
+code[class*="language-"]::-moz-selection, code[class*="language-"] ::-moz-selection {<br>
+text-shadow: none;<br>
+background: #b3d4fc;<br>
+}</p>
+<p dir="auto">pre[class*="language-"]::selection, pre[class*="language-"] ::selection,<br>
+code[class*="language-"]::selection, code[class*="language-"] ::selection {<br>
+text-shadow: none;<br>
+background: #b3d4fc;<br>
+}</p>
+<p dir="auto"><a class="user-mention notranslate" data-hovercard-type="organization" data-hovercard-url="/orgs/media/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/media">@media</a> print {<br>
+code[class*="language-"],<br>
+pre[class*="language-"] {<br>
+text-shadow: none;<br>
+}<br>
+}</p>
+<p dir="auto">/* Code blocks <em>/<br>
+pre[class</em>="language-"] {<br>
+padding: 1em;<br>
+margin: .5em 0;<br>
+overflow: auto;<br>
+}</p>
+<p dir="auto">:not(pre) &gt; code[class*="language-"],<br>
+pre[class*="language-"] {<br>
+background: #f5f2f0;<br>
+}</p>
+<p dir="auto">/* Inline code <em>/<br>
+:not(pre) &gt; code[class</em>="language-"] {<br>
+padding: .1em;<br>
+border-radius: .3em;<br>
+white-space: normal;<br>
+}</p>
+<p dir="auto">.token.comment,<br>
+.token.prolog,<br>
+.token.doctype,<br>
+.token.cdata {<br>
+color: slategray;<br>
+}</p>
+<p dir="auto">.token.punctuation {<br>
+color: #999;<br>
+}</p>
+<p dir="auto">.namespace {<br>
+opacity: .7;<br>
+}</p>
+<p dir="auto">.token.property,<br>
+.token.tag,<br>
+.token.boolean,<br>
+.token.number,<br>
+.token.constant,<br>
+.token.symbol,<br>
+.token.deleted {<br>
+color: #905;<br>
+}</p>
+<p dir="auto">.token.selector,<br>
+.token.attr-name,<br>
+.token.string,<br>
+.token.char,<br>
+.token.builtin,<br>
+.token.inserted {<br>
+color: #690;<br>
+}</p>
+<p dir="auto">.token.operator,<br>
+.token.entity,<br>
+.token.url,<br>
+.language-css .token.string,<br>
+.style .token.string {<br>
+color: #9a6e3a;<br>
+background: hsla(0, 0%, 100%, .5);<br>
+}</p>
+<p dir="auto">.token.atrule,<br>
+.token.attr-value,<br>
+.token.keyword {<br>
+color: #07a;<br>
+}</p>
+<p dir="auto">.token.function,<br>
+.token.class-name {<br>
+color: #DD4A68;<br>
+}</p>
+<p dir="auto">.token.regex,<br>
+.token.important,<br>
+.token.variable {<br>
+color: #e90;<br>
+}</p>
+<p dir="auto">.token.important,<br>
+.token.bold {<br>
+font-weight: bold;<br>
+}<br>
+.token.italic {<br>
+font-style: italic;<br>
+}</p>
+<p dir="auto">.token.entity {<br>
+cursor: help;<br>
+}</p>
+  &lt;/style&gt;
+  &lt;style&gt;
+  &lt;/style&gt;
+  &lt;style&gt;
+    .markdown-body {
+      box-sizing: border-box;
+      min-width: 200px;
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 45px;
+    }
+    .markdown-body table {
+      display: table;
+    }
+    .markdown-body li.task-list-item {
+      list-style-type: none;
+    }
+    .markdown-body li &gt; [type=checkbox] {
+      margin: 0 0 0 -1.3em;
+    }
+    .markdown-body input[type="checkbox"] ~ p {
+      margin-top: 0;
+      display: inline-block;
+    }
+    <a class="user-mention notranslate" data-hovercard-type="organization" data-hovercard-url="/orgs/media/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/media">@media</a> (max-width: 767px) {
+      .markdown-body {
+        padding: 15px;
+      }
+    }
+  &lt;/style&gt;
+  &lt;style&gt;&lt;/style&gt;
+
+
+  
+  <h1 id="user-content-todo-list" dir="auto">Todo List</h1>
+<hr>
+<h4 id="user-content-nginx" dir="auto">nginx</h4>
+<ul dir="auto">
+<li> <p dir="auto">启动、关闭、重启</p>
+</li>
+<li> <p dir="auto">配置修改</p>
+</li>
+<li> <p dir="auto">实现将thikphp部署到nginx上，需要修改不同的端口</p>
+</li>
+<li> <p dir="auto">日志查看</p>
+</li>
+</ul>
+<hr>
+<h4 id="user-content-apache" dir="auto">apache</h4>
+<ul dir="auto">
+<li> <p dir="auto">启动、关闭、重启</p>
+</li>
+<li> <p dir="auto">配置修改</p>
+</li>
+<li> <p dir="auto">实现将thikphp部署到apache上，需要配置不同的端口</p>
+</li>
+<li> <p dir="auto">日志查看</p>
+</li>
+</ul>
+<hr>
+<h5 id="user-content-thikphp" dir="auto">Thikphp</h5>
+<ul dir="auto">
+<li> <p dir="auto">回顾框架，调用逻辑，数据流转</p>
+</li>
+<li> <p dir="auto">前后端交互</p>
+</li>
+<li> <p dir="auto">内置数据库交互方法</p>
+</li>
+</ul>
+<hr>
+<h5 id="user-content-mysql" dir="auto">mysql</h5>
+<ul dir="auto">
+<li> <p dir="auto">数据库安装，配置，启动，关闭，重启</p>
+</li>
+<li> <p dir="auto">基本语法（增删改查）</p>
+</li>
+<li> <p dir="auto">多表联查</p>
+</li>
+<li> <p dir="auto">数据库常见测试方法</p>
+</li>
+</ul>
+<hr>
+<h5 id="user-content-php" dir="auto">php</h5>
+<ul dir="auto">
+<li> <p dir="auto">PHP安、启动、关闭、重启、日志查询</p>
+</li>
+<li> <p dir="auto">PHP版本切换，版本区别</p>
+</li>
+<li> <p dir="auto">PHP主要语法</p>
+</li>
+<li> <p dir="auto">phpunit</p>
+</li>
+<li> <p dir="auto">ditest</p>
+</li>
+<li> <p dir="auto">通过Thikphp+PHP实现五个功能（待定）</p>
+<ul dir="auto">
+<li> <p dir="auto">给图片加水印</p>
+</li>
+<li> <p dir="auto">通过身份证计算年龄</p>
+</li>
+<li> <p dir="auto">将手机号加密 &amp; 解密</p>
+</li>
+<li> <p dir="auto">判断3个数是否可以作为三角形的边</p>
+</li>
+<li> <p dir="auto">使用PHP封装一个get /post请求方法</p>
+</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h5 id="user-content-go" dir="auto">go</h5>
+<ul dir="auto">
+<li> <p dir="auto">基本语法</p>
+</li>
+<li> <p dir="auto">回顾测试过的项目（部署、启动、关闭、接口调用）</p>
+</li>
+</ul>
+<hr>
+<p dir="auto">LNMP</p>
+<ul dir="auto">
+<li> <p dir="auto">LNMP浅析</p>
+</li>
+<li> <p dir="auto">相关题</p>
+</li>
+</ul>
+<hr>
+<h5 id="user-content-jenkins" dir="auto">jenkins</h5>
+<ul dir="auto">
+<li> <p dir="auto">配置、启动、关闭、重启</p>
+</li>
+<li> <p dir="auto">本地配置Jenkins任务</p>
+</li>
+<li> <p dir="auto">Jenkins + phpunit + git实现自动构建</p>
+</li>
+</ul>
+  
+
 </div>
-<div id="container">
-    <center><img src="loading.gif" alt="loading" class="loading"></center>
-</div>
-<script type="text/ractive" id="listTpl">
-    <ul class="postlist">
-        {{#posts}}
-        <li class="postlist"><a href="#post/{{number}}">{{title}}</a><span class="datetime">{{formatTime(created_at)}}</span></li>
-        {{/posts}}
-    </ul>
-    {{#prev}}<a href="#p{{page-1}}" class="prev">上一页</a>{{/prev}}
-    {{#next}}<a href="#p{{page+1}}" class="next">下一页</a>{{/next}}
-</script>
-<script type="text/ractive" id="detailTpl">
-    {{#post}}
-     <h1>{{title}}</h1>
-     <span class="create_at">发表于 {{formatTime(created_at)}}</span>
-     <div class="content">{{{toHTML(body)}}}</div>
-    {{/post}}
-</script>
-<script type="text/ractive" id="titleTpl">
-{{title}}
-</script>
-<script src="app.js"></script>
+<h2>评论</h2>
+<section><p>wenxinYang · 2019-09-08</p><div class="content"><p dir="auto">加油，2周时间全部搞定</p></div></section>
+<p><a href="https://github.com/yangwenxingg/yangwenxingg.github.io/issues/2">在 GitHub 查看讨论</a></p></article></template>
+<template id="post-1"><article><h1>引子</h1>
+<p class="create_at">wenxinYang · 2019-08-25</p>
+<div class="content"><p dir="auto">带甲骨文字的文物为什么珍贵，因为它上面的信息及其珍贵，记录了当时的人们认为重要的信息！<br>
+以前也有过一些想法，将生活，学习和工作中的点滴进行记录。但实时未开启这段路程。<br>
+经过最的一些事，一些烦恼，一些感悟，我觉得，这个势在必行不是明天开始，也不是未来开始，而是现在。<br>
+记录的作用主要这么几点吧：<br>
+其一：用个可回顾的抓手来观察自己的成长; <br>
+其二：将精彩记录在案，等他时回顾细品芳香; <br>
+其三：将自己旅程中的坑明示出来，让后人避之; <br>
+其四：当我有了孩子，也能自豪的跟他说，这是我当年的心血＆成果。</p></div>
+<p><a href="https://github.com/yangwenxingg/yangwenxingg.github.io/issues/1">在 GitHub 查看讨论</a></p></article></template>
 </body>
 </html>
