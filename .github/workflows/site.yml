@@ -1,0 +1,45 @@
+name: Publish personal homepage
+
+on:
+  push:
+    branches: [master]
+  issues:
+    types: [opened, edited, closed, reopened, deleted]
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: personal-homepage
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: ${{ github.event_name != 'issues' || (github.event.issue.user.login == github.repository_owner && (startsWith(github.event.issue.title, '[博客]') || startsWith(github.event.issue.title, '[随想]') || startsWith(github.event.changes.title.from, '[博客]') || startsWith(github.event.changes.title.from, '[随想]'))) }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: actions/configure-pages@v6
+      - run: npm ci
+      - run: python3 scripts/news.py
+      - run: npm run build
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+      - uses: actions/deploy-pages@v5
+        id: deployment

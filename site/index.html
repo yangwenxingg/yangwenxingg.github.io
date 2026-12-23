@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0a10">
+  <meta name="description" content="文新的个人主页。写技术博客，记日常随想，收藏值得读的资讯。">
+  <meta property="og:title" content="文新 · 个人主页">
+  <meta property="og:description" content="技术博客、日常随想、资讯和 GitHub 项目。">
+  <title>文新 · 个人主页</title>
+  <link rel="icon" href="/assets/cassini-saturn.webp" type="image/webp">
+  <link rel="canonical" href="https://yangwenxingg.github.io/">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="module" src="/assets/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="/" aria-label="文新，返回首页">
+        <span class="brand-icon" aria-hidden="true">W</span>
+        <span>文新<span class="brand-domain"> / INDEX</span></span>
+      </a>
+      <nav class="topnav" aria-label="主导航">
+        <a href="/#blog">博客</a><a href="/#notes">随想</a><a href="/#news">资讯</a><a href="/#projects">项目</a>
+      </nav>
+      <div class="top-actions">
+        <button class="key-button" type="button" data-search aria-label="打开搜索"><span class="search-icon" aria-hidden="true"></span><kbd>⌘ K</kbd></button>
+        <a class="header-write" href="/write/">写作 <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="shell">
+    <section class="hero" aria-labelledby="hello">
+      <div class="hero-art" aria-hidden="true">
+        <img src="/assets/cassini-saturn.webp" alt="" width="1400" height="712" fetchpriority="high">
+      </div>
+      <div class="hero-copy">
+        <p class="eyebrow hero-eyebrow"><span></span> YANGWENXINGG.GITHUB.IO</p>
+        <h1 id="hello">你好，我是<br><strong>文新<span>。</span></strong></h1>
+        <p class="hero-description">写下做过的事、想过的问题，<br class="optional-break">也收藏一些值得读的东西。</p>
+        <div class="hero-actions">
+          <a href="#blog" class="button primary">读博客 <span aria-hidden="true">↓</span></a>
+          <a href="https://github.com/yangwenxingg" class="button ghost" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <a class="image-credit" href="https://science.nasa.gov/photojournal/saturn-approaching-northern-summer/" target="_blank" rel="noopener noreferrer">CASSINI / NASA · JPL · SSI <span aria-hidden="true">↗</span></a>
+    </section>
+
+    <button class="search-strip" type="button" data-search>
+      <span class="strip-icon"><span class="search-icon" aria-hidden="true"></span></span>
+      <span>搜文章、想法和项目<span class="strip-secondary">，也可以搜索网页</span></span>
+      <kbd>⌘ K</kbd>
+    </button>
+
+    <div class="content-grid">
+      <div class="main-column">
+        <section class="section" id="blog" aria-labelledby="blog-title">
+          <div class="section-heading">
+            <div><span class="eyebrow">WRITING</span><h2 id="blog-title">博客</h2></div>
+            <a href="/archive/" class="small-link">全部文章 <span aria-hidden="true">↗</span></a>
+          </div>
+          <div id="blog-list" class="editorial-list" aria-live="polite">
+            <p class="status">正在加载博客…</p>
+          </div>
+        </section>
+
+        <section class="section" id="notes" aria-labelledby="notes-title">
+          <div class="section-heading">
+            <div><span class="eyebrow">FIELD NOTES</span><h2 id="notes-title">随想</h2></div>
+            <a href="/archive/#notes" class="small-link">全部随想 <span aria-hidden="true">↗</span></a>
+          </div>
+          <div id="notes-list" class="notes-list" aria-live="polite">
+            <p class="status">正在加载随想…</p>
+          </div>
+        </section>
+      </div>
+
+      <aside class="side-column" aria-label="资讯与项目">
+        <section class="section" id="news" aria-labelledby="news-title">
+          <div class="section-heading">
+            <div><span class="eyebrow">RADAR</span><h2 id="news-title">资讯雷达</h2></div>
+            <span class="live-mark"><span></span> RSS</span>
+          </div>
+          <div class="news-panel">
+            <div class="news-sources" id="news-sources" aria-label="资讯来源"></div>
+            <div id="news-list" aria-live="polite"><p class="status">正在加载资讯…</p></div>
+            <p id="news-status" class="news-status"></p>
+          </div>
+        </section>
+
+        <section class="section" id="projects" aria-labelledby="projects-title">
+          <div class="section-heading">
+            <div><span class="eyebrow">OPEN SOURCE</span><h2 id="projects-title">项目</h2></div>
+            <a href="https://github.com/yangwenxingg?tab=repositories" class="small-link" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+          <div id="project-list" class="project-list"></div>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="shell site-footer">
+    <span>文新 <span class="footer-divider">/</span> 学不可以已</span>
+    <div><a href="https://github.com/yangwenxingg/yangwenxingg.github.io">源码 ↗</a><a href="#main">回到顶部 ↑</a></div>
+  </footer>
+</body>
+</html>
