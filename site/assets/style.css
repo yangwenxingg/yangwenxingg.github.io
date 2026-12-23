@@ -1,9 +1,9 @@
 @font-face {
-  font-family: "Wenxin Name";
-  src: url("./fonts/name.woff2") format("woff2");
+  font-family: "Notebook Serif";
+  src: url("./fonts/notes.woff2") format("woff2");
   font-weight: 900;
   font-display: swap;
-  unicode-range: U+6587, U+65B0;
+  unicode-range: U+7B14, U+8BB0;
 }
 @font-face {
   font-family: "Bricolage Grotesque";
@@ -24,7 +24,7 @@
   --yellow: #ebfc7a;
   --label: "Bricolage Grotesque", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
   --font: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
-  --serif: "Wenxin Name", "Songti SC", "Noto Serif CJK SC", SimSun, serif;
+  --serif: "Notebook Serif", "Songti SC", "Noto Serif CJK SC", SimSun, serif;
   --mono: "SFMono-Regular", "Cascadia Code", Consolas, monospace;
 }
 *, *::before, *::after { box-sizing: border-box; }
@@ -60,7 +60,6 @@ kbd { font: 10px var(--mono); white-space: nowrap; padding: 3px 4px; background:
 
 .hero { display: grid; position: relative; grid-template-columns: minmax(0, 1.42fr) minmax(0, 1fr); align-items: center; min-height: 366px; padding: 30px 0 34px; border-bottom: 1px solid var(--rule); }
 .hero-copy { position: relative; z-index: 1; padding-left: 0; }
-.hero-handle { margin: 0 0 6px; font: 750 12px var(--label); letter-spacing: .17em; color: var(--blue-dark); }
 .hero h1 { margin: 0 0 7px; font: 900 clamp(74px, 11.2vw, 147px)/.99 var(--serif); letter-spacing: -.036em; white-space: nowrap; }
 .hero h1 span { display: inline-block; width: .16em; height: .16em; margin-left: .14em; vertical-align: .008em; background: var(--blue); color: transparent; overflow: hidden; }
 .hero-motto { font-size: 23px; font-weight: 680; margin: 17px 0 6px; letter-spacing: -.025em; }
@@ -191,7 +190,6 @@ kbd { font: 10px var(--mono); white-space: nowrap; padding: 3px 4px; background:
   .key-button, .header-write { min-height: 33px; }
   .key-button kbd { display: none; }
   .hero { min-height: 244px; padding: 25px 0; grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr); gap: 2px; }
-  .hero-handle { font-size: 8px; margin-bottom: 7px; }
   .hero h1 { font-size: clamp(48px, 15vw, 92px); }
   .hero-motto { margin-top: 12px; font-size: 17px; }
   .hero-description { font-size: 12px; margin-bottom: 10px; }

@@ -21,7 +21,7 @@ OUTPUT = Path("site/content/news.json")
 def fetch_source(source):
     name, url = source
     try:
-        request = Request(url, headers={"User-Agent": "Wenxin Homepage RSS Reader/1.0"})
+        request = Request(url, headers={"User-Agent": "Personal Homepage RSS Reader/1.0"})
         with urlopen(request, timeout=12) as response:
             feed = ET.fromstring(response.read(2_000_000))
 

@@ -1,4 +1,4 @@
-# 文新 · 个人主页
+# 个人主页
 
 [打开主页](https://yangwenxingg.github.io/)
 
@@ -7,7 +7,7 @@
 ## 写作与发布
 
 1. 打开主页右上角的 [写作台](https://yangwenxingg.github.io/write/)，选栏目，写 Markdown。草稿保存在当前浏览器。
-2. 点「去 GitHub 发布」，使用 `yangwenxingg` 登录，在打开的 Issue 页面提交。正文较长时，按写作台提示把正文粘贴进去。
+2. 点「去 GitHub 发布」，使用站点所属的 GitHub 账号登录，在打开的 Issue 页面提交。正文较长时，按写作台提示把正文粘贴进去。
 3. 发布工作流完成后，文章出现在所选栏目，并可在站内搜索到。编辑该 Issue 会更新文章，关闭 Issue 会从站点撤下。
 
 也可以直接新建 Issue，标题以 `[博客] ` 或 `[随想] ` 开头。

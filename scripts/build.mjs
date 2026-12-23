@@ -74,10 +74,10 @@ function page({ title, path, description, body, kind }) {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f9f8f4">
   <meta name="description" content="${escapeHtml(description)}">
-  <title>${escapeHtml(title)} · 文新</title>
+  <title>${escapeHtml(title)} · 个人主页</title>
   <link rel="canonical" href="${origin}${path}">
   <link rel="icon" href="/assets/profile-avatar.webp" type="image/webp">
-  <link rel="stylesheet" href="/assets/style.css?v=2">
+  <link rel="stylesheet" href="/assets/style.css?v=3">
   <script type="module" src="/assets/app.js?v=2"></script>
 </head>
 <body data-page="${kind}">
@@ -100,7 +100,7 @@ async function writePage(path, options) {
 await writePage('/archive/', {
   title: '博客与随想',
   kind: 'archive',
-  description: '浏览文新的技术博客和随想。',
+  description: '浏览技术博客和随想。',
   body: `<a class="small-link back-link" href="/">← 返回主页</a>
     <h1 class="page-title">博客与随想</h1>
     <div class="tabs archive-tabs" aria-label="文章分类">
@@ -143,7 +143,7 @@ for (const post of posts) {
   await writePage(post.href, {
     title: post.title,
     kind: 'post',
-    description: '文新的' + name + '《' + post.title + '》。',
+    description: name + '《' + post.title + '》。',
     body: `<article class="article" data-post-id="${post.id}">
       <a class="small-link back-link" href="/archive/${post.type === 'note' ? '#notes' : ''}">← 返回${name}归档</a>
       <header class="article-header">
