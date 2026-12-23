@@ -60,12 +60,19 @@ function postRow(post, icon = post.type === 'note' ? '想' : '文') {
   return link;
 }
 
-function noteCard(post) {
-  const link = element('a', 'note-card');
+function featuredPost(post) {
+  const link = element('a', 'featured-post');
   link.href = post.href;
+  const meta = element('span', 'featured-meta');
   const time = element('time', 'item-date', post.date);
   time.dateTime = post.date;
-  link.append(element('span', 'item-title', post.title), element('span', 'item-summary', excerpt(post.body)), time);
+  meta.append(element('span', '', '最新文章'), time);
+  link.append(meta, element('span', 'featured-title', post.title));
+  const summary = excerpt(post.body);
+  if (summary) link.append(element('span', 'featured-summary', summary));
+  const arrow = element('span', 'featured-arrow', '↗');
+  arrow.setAttribute('aria-hidden', 'true');
+  link.append(arrow);
   return link;
 }
 
@@ -94,8 +101,14 @@ function renderHome(site) {
     blog.replaceChildren(link);
     return;
   }
-  listInto(blog, site.posts.filter((post) => post.type === 'blog').slice(0, 4), (post) => postRow(post), '还没有博客。');
-  listInto($('#notes-list'), site.posts.filter((post) => post.type === 'note').slice(0, 3), noteCard, '还没有随想。');
+  const [featured, ...recent] = site.posts.filter((post) => post.type === 'blog').slice(0, 4);
+  if (featured) {
+    $('#featured-blog').replaceChildren(featuredPost(featured));
+    blog.replaceChildren(...recent.map((post) => postRow(post)));
+  } else {
+    blog.replaceChildren(status('还没有博客。'));
+  }
+  listInto($('#notes-list'), site.posts.filter((post) => post.type === 'note').slice(0, 3), (post) => postRow(post), '还没有随想。');
   listInto($('#project-list'), site.projects, projectCard, '还没有展示的项目。');
 }
 

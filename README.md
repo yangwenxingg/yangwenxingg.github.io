@@ -22,4 +22,4 @@ npm run preview
 
 打开 `http://127.0.0.1:4173`。本地构建默认使用归档。GitHub Actions 发布时使用仓库令牌读取新增文章，抓取 RSS，并把站点部署到 GitHub Pages。
 
-资讯来源包括少数派和 GitHub Blog，工作流每 6 小时刷新。主页土星照片来自 NASA/JPL-Caltech/Space Science Institute 的 [Cassini 任务](https://science.nasa.gov/photojournal/saturn-approaching-northern-summer/)。
+资讯来源包括少数派和 GitHub Blog，工作流每 6 小时刷新。主页照片使用站主的 GitHub 头像。

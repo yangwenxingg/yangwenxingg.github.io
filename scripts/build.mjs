@@ -72,13 +72,13 @@ function page({ title, path, description, body, kind }) {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b0a10">
+  <meta name="theme-color" content="#f9f8f4">
   <meta name="description" content="${escapeHtml(description)}">
   <title>${escapeHtml(title)} · 文新</title>
   <link rel="canonical" href="${origin}${path}">
-  <link rel="icon" href="/assets/cassini-saturn.webp" type="image/webp">
-  <link rel="stylesheet" href="/assets/style.css">
-  <script type="module" src="/assets/app.js"></script>
+  <link rel="icon" href="/assets/profile-avatar.webp" type="image/webp">
+  <link rel="stylesheet" href="/assets/style.css?v=2">
+  <script type="module" src="/assets/app.js?v=2"></script>
 </head>
 <body data-page="${kind}">
 ${header}
