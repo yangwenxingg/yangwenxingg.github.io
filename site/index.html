@@ -3,27 +3,27 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f9f8f4">
+  <meta name="theme-color" content="#0d1211">
   <meta name="description" content="技术笔记、日常随想、资讯和 GitHub 项目。">
   <meta property="og:title" content="个人主页">
   <meta property="og:description" content="技术笔记、日常随想、资讯和 GitHub 项目。">
   <title>个人主页</title>
-  <link rel="icon" href="/assets/profile-avatar.webp" type="image/webp">
+  <link rel="icon" href="/assets/site-icon.png" type="image/png">
   <link rel="canonical" href="https://yangwenxingg.github.io/">
-  <link rel="stylesheet" href="/assets/style.css?v=3">
-  <script type="module" src="/assets/app.js?v=2"></script>
+  <link rel="stylesheet" href="/assets/style.css?v=4">
+  <script type="module" src="/assets/app.js?v=4"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">跳到正文</a>
   <header class="topbar">
     <div class="shell topbar-inner">
-      <a class="brand" href="/" aria-label="返回首页"><span>笔记</span><span class="brand-dot" aria-hidden="true"></span></a>
+      <a class="brand" href="/" aria-label="返回首页"><span class="terminal-mark" aria-hidden="true">&gt;_</span><span>个人主页</span></a>
       <nav class="topnav" aria-label="主导航">
         <a href="/#blog">博客</a><a href="/#notes">随想</a><a href="/#news">资讯</a><a href="/#projects">项目</a>
       </nav>
       <div class="top-actions">
         <button class="key-button" type="button" data-search aria-label="打开搜索"><span class="search-icon" aria-hidden="true"></span><span class="key-label">搜索</span><kbd>⌘ K</kbd></button>
-        <a class="header-write" href="/write/">写作 <span aria-hidden="true">↗</span></a>
+        <a class="header-write" href="/write/">写作台 <span aria-hidden="true">↗</span></a>
       </div>
     </div>
   </header>
@@ -31,17 +31,27 @@
   <main id="main" class="shell">
     <section class="hero" aria-labelledby="hello">
       <div class="hero-copy">
-        <h1 id="hello">笔记<span aria-hidden="true">.</span></h1>
-        <p class="hero-motto">学不可以已。</p>
-        <p class="hero-description">写技术笔记，记一点随想。</p>
-        <a href="/archive/" class="text-action">文章归档 <span aria-hidden="true">↗</span></a>
+        <p class="hero-kicker"><span aria-hidden="true"></span> 个人工作台</p>
+        <h1 id="hello">技术笔记<span>与随想<span class="heading-cursor" aria-hidden="true"></span></span></h1>
+        <p class="hero-description">学不可以已。</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#blog">开始阅读 <span aria-hidden="true">↓</span></a>
+          <button type="button" class="button ghost" data-search><span class="search-icon" aria-hidden="true"></span> 搜索内容</button>
+        </div>
       </div>
-      <div class="hero-profile">
-        <a class="profile-card" href="https://github.com/yangwenxingg" target="_blank" rel="noopener noreferrer" aria-label="打开 GitHub 主页">
-          <img src="/assets/profile-avatar.webp" alt="GitHub 头像，镜头前伸出一只手" width="360" height="360" fetchpriority="high">
-          <span class="profile-label"><strong>GitHub</strong><span aria-hidden="true">↗</span></span>
-        </a>
-      </div>
+
+      <section id="content-map" class="content-map" aria-labelledby="map-title">
+        <div class="map-header">
+          <h2 id="map-title"><span aria-hidden="true"></span> 内容图谱</h2>
+          <span class="map-instruction">选一个节点开始</span>
+        </div>
+        <div class="map-plane">
+          <canvas aria-hidden="true"></canvas>
+          <a class="map-node map-blog" data-node="blog" href="#blog"><span>博客</span><strong class="map-count"></strong></a>
+          <a class="map-node map-note" data-node="note" href="#notes"><span>随想</span><strong class="map-count"></strong></a>
+          <a class="map-node map-project" data-node="project" href="#projects"><span>项目</span><strong class="map-count"></strong></a>
+        </div>
+      </section>
     </section>
 
     <div class="content-grid">
@@ -93,7 +103,7 @@
   </main>
 
   <footer class="shell site-footer">
-    <span class="footer-name">笔记<span class="brand-dot" aria-hidden="true"></span></span>
+    <span class="footer-name"><span class="terminal-mark" aria-hidden="true">&gt;_</span> 个人主页</span>
     <div><a href="https://github.com/yangwenxingg/yangwenxingg.github.io">网站源码 ↗</a><a href="#main">回到顶部 ↑</a></div>
   </footer>
 </body>

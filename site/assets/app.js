@@ -94,6 +94,11 @@ function listInto(list, entries, render, empty) {
 function renderHome(site) {
   const blog = $('#blog-list');
   if (!blog) return;
+  const map = $('#content-map');
+  if (map) {
+    import('./content-map.js').then(({ renderContentMap }) => renderContentMap(map, site))
+      .catch((error) => console.warn('Content map could not load', error));
+  }
   if (!site) {
     $('#notes-list').replaceChildren(status('随想暂时无法加载。'));
     const link = element('a', 'status small-link', '在 GitHub 浏览文章 ↗');
